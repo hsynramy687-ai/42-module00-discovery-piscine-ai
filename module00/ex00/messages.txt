@@ -1,1 +1,82 @@
+MESSAGE 1
+Tool used:  Gemini
+Original prompt: write me an email for my boss
+Result: 
+Hi [Boss's Name],
 
+I wanted to reach out regarding [Topic/Project].
+
+[Write your main message or update here.]
+
+Please let me know if you have any questions or would like to discuss this further.
+
+Best regards,
+
+Improved prompt: my name is  Ahmad and  Project manager at 
+Lumio
+, a 40-person company that makes lamps and
+light fittings so we sent massage  to manager ask Marek, your manager, how Lumio's move to Magrathea will work (exact date and
+time, what everyone has to prepare, what is covered…); 
+Result: 
+Hi Marek,
+
+I hope you're doing well. I wanted to reach out and ask for a few more details about how Lumio's move to Magrathea will work so I can plan ahead with the team.
+
+Could you let me know:
+- The exact date and time of the move
+- What everyone needs to prepare beforehand
+- What logistics or expenses are covered by the company
+
+Please let me know if there's anything else we should keep in mind.
+
+Best regards,
+Ahmad
+What made the difference:more information about me name and  name of manager and name of company  about the work. 
+
+MESSAGE 2
+Tool used:  Gemini
+Original prompt:
+dinner idea 
+Result: 
+arlic Butter Chicken & Veggies: Pan-seared chicken breast tossed with roasted broccoli, bell peppers, and baby potatoes in garlic herb butter.
+
+Creamy Tomato Pasta: Penne or spaghetti in a quick sauce made from crushed tomatoes, garlic, olive oil, a splash of cream, and fresh basil.
+
+Beef or Chicken Shawarma Bowls: Spiced meat served over rice with chopped cucumber, tomatoes, pickles, and a drizzle of tahini or garlic sauce.
+
+15-Minute Stir-Fry: Sliced beef, chicken, or tofu sautéed with mixed vegetables, soy sauce, ginger, and sesame oil over steamed rice.
+
+Baked Salmon & Lemon Rice: Oven-baked salmon fillets seasoned with lemon and oregano, paired with herbed rice and a simple green salad.
+Improved prompt: 
+ i need idea foe dinner but information about family  You live with your partner and your 2 children, aged 9 and 6. 4 people
+at the table Each dinner takes 30 minutes maximum to prepare.
+Result: 
+DIY Taco or Fajita Bar (20 mins): Sauté sliced chicken or ground beef with taco seasoning, and set out warm tortillas, shredded cheese, diced tomatoes, lettuce, and sour cream so everyone—especially the kids—can build their own.
+
+One-Pan Pesto Chicken & Pasta (25 mins): Boil penne or rotini while pan-searing bite-sized chicken pieces. Toss everything together with store-bought basil pesto, cherry tomatoes, and grated parmesan.
+
+Sheet-Pan Sausage, Potatoes & Green Beans (30 mins): Slice pre-cooked chicken or beef sausages, baby potatoes (cut small so they cook fast), and green beans. Toss with olive oil, garlic powder, and salt, then roast at 220°C (425°F) for 20–25 minutes.
+
+Homemade Mini Pita Pizzas (20 mins): Use pita bread or naan as the crust. Let the 9- and 6-year-old top their own with tomato sauce, mozzarella, and toppings like bell peppers, olives, or pepperoni, then bake for 10 minutes.
+
+Quick Fried Rice with Egg & Veggies (20 mins): Use leftover cooked rice (or microwaveable rice pouches) and stir-fry with frozen peas and carrots, scrambled eggs, soy sauce, and a touch of sesame oil. Add diced chicken or shrimp for extra protein.
+What made the difference: give ai information about family number of children and dinner for days and max 30 minutes every dinner .
+MESSAGE 3
+Tool used: Gemini
+Original prompt: 
+ explain pensions
+Result: 
+Main Types of PensionsTypeWho Sets It UpHow Retirement Income Is DeterminedDefined Benefit (DB)EmployerPromises a guaranteed income for life based on a formula using your salary and years of service. Your employer takes on the investment risk.Defined Contribution (DC)Employer or individualBuilds a personal pot of money. The final payout depends on how much was contributed and how well the investments performed.State / GovernmentGovernmentPaid regularly once you reach the official retirement age, usually based on your working years or social security contributions.Personal / PrivateIndividualA self-arranged plan (usually a defined contribution scheme) opened through a bank, insurer, or investment provider.
+Improved prompt: 
+for pensions: explain them simply to your 9-year-old, who is asking you why their grandmother
+doesn't work any more. 
+
+Result: 
+Imagine a pension is like a giant, special piggy bank that you start filling up when you are a grown-up with a job.
+
+Every time Grandma got paid for working, a little bit of her money went straight into that special piggy bank. Sometimes her job even added extra money into it as a thank-you for her hard work.
+
+She kept putting money in, little by little, for many, many years—and over time, that money grew even bigger.
+
+Now that Grandma is older, she has worked hard enough and it’s her turn to rest, relax, and spend time with family. Because she saved up so much in her pension piggy bank, she can take money out of it every month to pay for her house, groceries, and fun things—without having to go to work anymore!
+What made the difference:Specifying the target audience (a 9-year-old) and the real question about her grandmother made the explanation simple and relatable
