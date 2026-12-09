@@ -1,1 +1,22 @@
+1. NOTICE PERIOD IN THE LEASE
+Article 6.1 requires a notice period of THREE (3) MONTHS for notice given by the tenant, sent by recorded delivery with acknowledgement of receipt, bailiff's notice, or hand delivery against a signed receipt.
 
+2. REDUCED NOTICE PERIOD
+Possible: yes
+Reason(s): The rented flat is located in Light City (Ursa Minor Beta), which is listed as a high-demand rental area in the Housing Code appendix. Under Article L-213, the tenant must state the reason in the notice letter and provide proof when sending it; otherwise, the standard three-month notice period applies. (Note: Magrathea is not in the high-demand rental areas list, and employer relocation is not listed as a qualifying ground in Article L-213.)
+Article(s) of the Housing Code: Article L-213 (1° and final paragraph on stating the reason and providing proof) and the Appendix (high-demand rental areas).
+
+3. EARLIEST DEPARTURE
+Letter sent: today
+Estimated receipt by the landlord: in 3 to 5 days (depending on delivery method under Article L-214)
+Earliest possible departure: in 1 month from the day the landlord receives the notice letter (under Articles L-213 and L-214)
+Compatible with the move in 5 weeks: yes
+Explanation: Under Article L-214, the reduced one-month notice period starts on the day the landlord receives the notice letter. Since Light City is a high-demand area under Article L-213 (1°), sending the letter today with proof of the qualifying ground allows the one-month period to finish around or before the 5-week move, avoiding extra rent under Article L-215 (whereas a standard three-month notice would exceed 5 weeks).
+
+4. FORBIDDEN CLAUSES
+| Lease clause (article) | What it says | Housing Code article that forbids it |
+| --- | --- | --- |
+| Article 4.1 (Method of payment) | Requires the tenant to pay rent exclusively by direct debit from their bank account | Article L-220 (a) |
+| Article 4.2 (Late payment) | Imposes an automatic penalty equal to 10% of the rent per week of delay | Article L-220 (b) |
+| Article 7.3 (Insurance) | Requires insuring the home exclusively with VOGON INSURANCE | Article L-220 (d) |
+| Article 7.5 (Pets) | Strictly forbids keeping any pet whatsoever in the home | Article L-220 (c) (forbids banning pets except dangerous species such as the Ravenous Bugblatter Beast of Traal) |
